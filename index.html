@@ -1,216 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-
-    <link rel="stylesheet" href="bootstrap.min.css">
-    <link rel="Stylesheet" href="node_modules/font-awesome/css/font-awesome.min.css">
-    <link rel="Stylesheet" href="./node_modules/bootstrap-social/bootstrap-social.css">
-    <title>Wafa Benyahia</title>
-    <link rel="icon" href="assets/myLogo2.png">
-    <link rel="Stylesheet" href="style.css" type="text/css" />
-    <link rel="Stylesheet" href="styleScss.css" type="text/css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@500&display=swap" rel="Stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wafa Benyahia — Full-Stack Software Engineer experienced in Vue.js, .NET, React, PHP and SQL.">
+  <meta name="theme-color" content="#101322">
+  <title>Wafa Benyahia | Full-Stack Software Engineer</title>
+  <link rel="icon" href="assets/myLogo2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#101322;--panel:#181d30;--panel2:#1d2339;--text:#f4f5fb;--muted:#aab1c7;--accent:#b49aff;--accent2:#83d8d0;--line:rgba(255,255,255,.10);--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,19,34,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 1.25rem "Space Grotesk";letter-spacing:-.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:25px;align-items:center}.navlinks a{font-size:.9rem;color:var(--muted)}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center;min-height:570px}.eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}.hero h1{font:700 clamp(2.8rem,7vw,5.3rem)/1.04 "Space Grotesk";letter-spacing:-.065em;margin:18px 0}.hero h1 span{color:var(--accent)}.role{font-size:1.25rem;color:var(--muted);margin:0 0 22px}.intro{max-width:650px;color:var(--muted);font-size:1.05rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center}.btn.primary{background:var(--accent);color:#171326;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);transition:.2s}.portrait{width:min(100%,300px);aspect-ratio:1;border-radius:28px;background:linear-gradient(145deg,#292342,#1b3941);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden;margin:auto}.portrait img{width:100%;height:100%;object-fit:cover}
+    section{padding:78px 0;border-top:1px solid var(--line)}.section-kicker{color:var(--accent2);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.section-title{font:700 clamp(2rem,4vw,3rem) "Space Grotesk";letter-spacing:-.05em;margin:8px 0 30px}.lead{font-size:1.08rem;color:var(--muted);max-width:850px}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px}.facts{display:grid;gap:14px}.fact{padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.fact strong{display:block;font:600 1rem "Space Grotesk"}.fact span{color:var(--muted);font-size:.92rem}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.skill-card h3,.card h3{font:600 1.1rem "Space Grotesk";margin:0 0 12px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.84rem;color:#d9d3f5;background:rgba(180,154,255,.12);border:1px solid rgba(180,154,255,.2);border-radius:999px;padding:5px 10px}
+    .timeline{display:grid;gap:18px}.job{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.job-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.job h3{font:600 1.2rem "Space Grotesk";margin:0}.company{color:var(--accent);font-weight:600}.date{color:var(--muted);font-size:.9rem}.job p{color:var(--muted);margin:12px 0}.job ul{color:var(--muted);padding-left:20px;margin-bottom:0}.job li{margin:7px 0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card p{color:var(--muted)}.card a{color:var(--accent2);font-weight:700}.project-type{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent2);font-weight:700}
+    .contact-box{background:linear-gradient(135deg,#25213e,#1a3039);border:1px solid var(--line);border-radius:20px;padding:35px}.contact-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}.textlink{color:var(--accent2);font-weight:700}
+    footer{padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0;gap:35px}.portrait{grid-row:1;width:190px}.about-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px;flex-wrap:wrap;justify-content:flex-end}.navlinks a{font-size:.8rem}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}nav{padding:14px 0;align-items:flex-start}.navlinks{max-width:245px}.skills-grid,.projects{grid-template-columns:1fr}.hero{min-height:auto}.hero h1{font-size:3.1rem}.contact-box{padding:24px}}
+  </style>
 </head>
 <body>
-    <nav class="navbar navbar-dark navbar-expand-sm mb-5" id="navbar_top">
-        <div class="container">
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#Navbar">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <a class="navbar-brand mr-auto" href="#"><img src="assets/myLogo2.png" height="60" width="80"></a>
-            <div class="collapse navbar-collapse" id="Navbar">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#">Home</a></li>
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#aboutme"></span> About</a></li>
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#skills"> Skills</a></li>
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#experience"> Experience</a></li>
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#works">Portfolio</a></li>
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#certificates">Certificates</a></li>
-                    <li class="nav-item active mx-3 h6"><a class="nav-link" href="#contacts">Contacts</a></li>
-                </ul>
-            </div>         
-        </div>
-    </nav>
-    <div class="container intro mt-5 text-white">
-        <div class="row p-5">
-            <div class="col-lg-6 col-sm-10">
-                <div class="row">
-                    <h5 class="col-12 mt-5">Greetings! I'm</h5>
-                    <h1 class="col-12">Wafa Benyahia</h1>
-                    <div class="words">
-                        <span class="passion">Software engineer</span>
-                        <span class="passion">Junior full stack web developer</span>
-                    </div>
-                </div>
-                <div class="row mt-5">
-                    <a href="#contacts" class="btn buttonP" role="button" aria-pressed="true">Contact me <i class="fa fa-envelope-o"></i></a>
-                    <a class="ml-4 mt-4" href="#aboutme">More about me</a>  
-                </div>
-            </div>
-            <div class="col-lg-6 d-none d-lg-flex justify-content-center align-items-center">
-                <img height="300" src="assets/me-01.png" >
-            </div>
-            
-        </div>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Wafa<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
     </div>
-    <div class="container mt-5">
-        <div class="row">
-            <div class="col-lg-4 d-none d-lg-flex justify-content-center align-items-center">
-                <img height="300" src="assets/bg-02.png" >
-            </div>
-            <div class="col-lg-8 col-sm-10  aboutMe" id="aboutme">
-                <h3 class="aboutme" >About me</h3>
-                <h1>I'm Wafa</h1>
-                <h1>BENYAHIA</h1>
-                <h5>Algerian</h5>
-                <h5>Software engineer</h5>
-                <h5>Full stack Web developer</h5>
-                <h5>and DL passionnate</h5>
-                <p class="skillExp">
-                    I'm a software engineer graduated in 2023 from ESI, Algiers (Ecole Supérieure d'Informatique).
-                    During my academic Learning, i gained knowledge on multiple steps of building a software from client specifications writing, software design, development, testing and deploying. I had the chance to apply most of what i learned in academic projects and internships and now i'm investing my knowledge in my job while learning always new competences. 
-                    
-                </p>
-                <a href="assets/cv.pdf" class="btn buttonP2 pt-3" role="button" aria-pressed="true" target="blank">My CV <i class="fa fa-download" aria-hidden="true"></i></a>
-            </div>
-        </div>
-        
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Hello, I'm</div>
+      <h1>Wafa <span>Benyahia</span></h1>
+      <p class="role">Full-Stack Software Engineer</p>
+      <p class="intro">I build and improve web applications across the frontend, backend, and database layers. I enjoy turning real business needs into reliable software and continuously learning better ways to engineer solutions.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="assets/cv.pdf" target="_blank" rel="noopener">View my CV ↗</a>
+      </div>
     </div>
-    <div class="skills" id="skills">
-        <div class="container ">
-            <div class="row">
-                <div class="col-lg-6 col-sm-12">
-                    <h1 class="purple-title">My skills</h1>
-                    <p class="skillExp">I've worked on academic projects starting from study case until deployement,
-                        </br>also i have an experience working with teams on resolving real life problems by applying technology solutions.
-                        </br>My passion of Artificial intelligence and Deep Learning sparked me to get involved in it and study it to be able to
-                        solve data science problems and understand human behaviours and thinking. 
-                    </p>
-                </div>
-                <div class="col-lg-6 col-sm-12">
-                    <p class="skill">Frontend Web development(html, css, Bootstrap, Javascript, jquery, ReactJS)</p>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <p class="skill  mt-4">Backend Web development(Php and NodeJS)</p>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <p class="skill  mt-4">Databases (PostgerSql, MySQL )</p>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <p class="skill mt-4">Project management(Git & Github)</p>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <p class="skill mt-4">Data Analysis (using R)</p>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 55%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <p class="skill mt-4">Deep Learning (with Python)</p>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-        
+    <div class="portrait">
+      <img src="assets/me-01.png" alt="Portrait of Wafa Benyahia" onerror="this.style.display='none'">
     </div>
-    <div class="works px-1" id="works">
-        <h1 class="mt-5 text-center text-white">Some of my work</h1>
-            <div class="row mt-5 ">
-                <div class="card col-lg-3 col-md-10 mx-auto  mb-1 " >
-                    <div class="text-center card-title mt-3">
-                        <h4>Matrans site</h4>
-                    </div>
-                    <div class="card-body">
-                      <img class="rounded work-image col-12 " src="assets/accueil.jpeg">
-                      <div class="image__overlay mage__overlay--blur px-2">
-                            <p class="image__description text-center">
-                                Matrans is a VTC  website which allows users to post announces inorder to find transporters 
-                                to transport their packages.
-                                </br><a href="https://github.com/WafaBen/Matrans" target="blank" class="plink col-12">See Code</a>
-                        
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="card col-lg-3 col-md-10 mx-auto mb-1" >
-                    <div class="text-center card-title mt-3">
-                        <h4>Matrans-ADMIN</h4>
-                    </div>
-                    <div class="card-body">
-                        <img class="rounded work-image col-12" src="assets/gestion2.jpeg">
-                        <div class="image__overlay mage__overlay--blur px-2">
-                            <p class="image__description text-center">
-                                Matrans-ADMIN is an admins' website which allows them to manage Matrans site eg: to validate transporters
-                                registrations and posted announces, also to control prices and to receive all problems between clients, to ban toxic clients.
-                                They can also manage displayed news and advertisements ...etc.
-                                </br><a href="https://github.com/WafaBen/Matrans-ADMINS" target="blank" class="plink col-12">See Code</a>
-                        
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="card col-lg-3 col-md-10 mx-auto mb-1" >
-                    <div class="text-center card-title mt-3">
-                        <h4>CirSim</h4>
-                    </div>
-                    <div class="card-body">
-                      <img class="rounded work-image col-12" src="assets/cirsim.jpg">
-                      <div class="image__overlay mage__overlay--blur px-2">
-                        <p class="image__description text-center">
-                            CirSim is a logic port simulator, realised as a desktop app with C# .NET.
-                            We can create different circuits with multiple types of components and simulate them.
-                            </br><a href="https://github.com/WafaBen/CirSim" target="blank" class="plink col-12">See Code</a><a href="https://www.youtube.com/channel/UC3KdAuRxlxRlmXwlBDHF-9Q" target="blank" class="plink col-12">Demo</a>
-                    
-                        </p>
-                       </div>
-                    </div>
-                </div>
-            </div>
-            
-    </div>
-    <div class="cerificates mt-5 mb-5" id="certificates">
-       <h1 class="mt-5 text-center text-white">My certifcates</h1>
-            <div class="row justify-content-center mb-2 mx-0">
-                <img class="col-lg-5 col-sm-10 mb-1" style="height: 300px;" src="assets/dl.PNG" />
-                <img class="col-lg-5 col-sm-10 mb-1" style="height: 300px;" src="assets/c4.PNG" />
-            </div>
-            <div class="row justify-content-center mx-0">
-                <img class="col-lg-3 col-sm-10 mb-1 " style="height: 280px;" src="assets/c1.PNG" />
-                <img class="col-lg-3 col-sm-10 mb-1 " style="height: 280px;" src="assets/c2.PNG" />
-                <img class="col-lg-3 col-sm-10 mb-1 " style="height: 280px;" src="assets/c3.PNG" />
-            </div>
-    </div>
-    <div class="skills" id="contacts">
-        <h1 class="mt-5  purple-title">Contact Me</h1>
-        <div class="row">
-            <i class="fa fa-envelope fa-lg" aria-hidden="true"></i>
-            <a href="mailto:wafabenyahia85@gmail.com" class="mail"> &nbsp; wafa52.benyahia21@gmail.com</a>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-kicker">A little about me</div>
+      <h2 class="section-title">Building useful software, end to end.</h2>
+      <div class="about-grid">
+        <div>
+          <p class="lead">I'm a Software Engineer who graduated from ESI Algiers in 2023, with nearly 3 years of professional experience in web development.</p>
+          <p class="lead">I've contributed to healthcare software and multi-tenant SaaS platforms, working on new modules, adapting existing components, and improving applications as business requirements evolve. My work spans frontend development, backend services, database design and querying, testing, and deployment.</p>
+          <p class="lead">I value clear communication and collaboration. Working with commercial and client-facing teams has helped me translate user needs into practical technical solutions. I'm also interested in how AI can make software development more effective and how AI-powered products can solve real problems.</p>
         </div>
-        <div class="row mt-1">
-            <i class="fa fa-github fa-lg" aria-hidden="true"></i>
-            <a href="https://github.com/WafaBen" class="mail"> &nbsp; Github</a>
+        <div class="facts">
+          <div class="fact"><strong>Based in</strong><span>Algeria · Open to remote opportunities</span></div>
+          <div class="fact"><strong>Focus</strong><span>Full-stack web development</span></div>
+          <div class="fact"><strong>Education</strong><span>ESI Algiers · Software Engineering · 2023</span></div>
+          <div class="fact"><strong>Languages</strong><span>French (C1) · English (B2)</span></div>
         </div>
-        <div class="row mt-1">
-            <i class="fa fa-linkedin fa-lg" aria-hidden="true"></i>
-            <a href="https://www.linkedin.com/in/wafa-benyahia-408137199/" class="mail"> &nbsp; LinkedIn</a>
-        </div>
-        
+      </div>
     </div>
-    <p class="text-center text-white">&copy; Created by WAFA BENYAHIA 2024</p>
-    <script src="script.js"></script>
-    <script src="query.js"></script>
-    <script src="node_modules/jquery/dist/jquery.slim.min.js"></script>
-    <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
-    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-kicker">What I work with</div>
+      <h2 class="section-title">Technical skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>Frontend</h3><div class="tags"><span class="tag">Vue.js</span><span class="tag">React.js</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Material UI</span></div></div>
+        <div class="skill-card"><h3>Backend</h3><div class="tags"><span class="tag">C#</span><span class="tag">.NET</span><span class="tag">PHP</span><span class="tag">Node.js</span><span class="tag">REST APIs</span></div></div>
+        <div class="skill-card"><h3>Databases</h3><div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span></div></div>
+        <div class="skill-card"><h3>Testing</h3><div class="tags"><span class="tag">Playwright</span><span class="tag">Unit Testing</span></div></div>
+        <div class="skill-card"><h3>DevOps & Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Cloud Deployment</span></div></div>
+        <div class="skill-card"><h3>Practices</h3><div class="tags"><span class="tag">Agile Collaboration</span><span class="tag">Debugging</span><span class="tag">Performance Optimization</span><span class="tag">Multi-tenant Systems</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-kicker">Where I've contributed</div>
+      <h2 class="section-title">Professional experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-top"><div><h3>Software Engineer</h3><div class="company">BitsMagn · Healthcare Management Software</div></div><div class="date">Current</div></div>
+          <p>Contributing to healthcare management software used by clients across Africa.</p>
+          <ul>
+            <li>Developing and maintaining application modules using Vue.js, C#/.NET, and SQL.</li>
+            <li>Building new functionality from scratch and adapting reusable components to support existing and new modules.</li>
+            <li>Participating in the migration of a module from .NET Blazor to Vue.js.</li>
+            <li>Writing and maintaining end-to-end tests with Playwright and working with REST APIs.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-top"><div><h3>Full-Stack Software Developer</h3><div class="company">ThinlineDZ · Multi-tenant SaaS Platform</div></div><div class="date">Previous experience</div></div>
+          <p>Worked on a multi-tenant platform and management application, from architecture decisions to deployment.</p>
+          <ul>
+            <li>Helped design and implement a multi-tenant architecture across frontend, backend, and database layers.</li>
+            <li>Developed administration modules for managing clients and merchants, with configurable interfaces and features.</li>
+            <li>Implemented backend functionality, REST APIs, database queries, and Firebase push-notification configuration.</li>
+            <li>Contributed to query performance improvements, Docker-based environments, CI/CD, and cloud deployments.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-kicker">Selected work</div>
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <div class="project-type">Web application</div><h3>Matrans</h3>
+          <p>A VTC platform that connects people looking to transport packages with transport providers. Includes a separate administration interface for managing registrations, announcements, and platform activity.</p>
+          <a href="https://github.com/WafaBen/Matrans" target="_blank" rel="noopener">View project ↗</a>
+          <span aria-hidden="true"> · </span><a href="https://github.com/WafaBen/Matrans-ADMINS" target="_blank" rel="noopener">Admin code ↗</a>
+        </article>
+        <article class="card">
+          <div class="project-type">Desktop application</div><h3>CirSim</h3>
+          <p>A C#/.NET desktop application for creating and simulating logic circuits using different types of components.</p>
+          <a href="https://github.com/WafaBen/CirSim" target="_blank" rel="noopener">View code ↗</a>
+          <span aria-hidden="true"> · </span><a href="https://www.youtube.com/channel/UC3KdAuRxlxRlmXwlBDHF-9Q" target="_blank" rel="noopener">Demo channel ↗</a>
+        </article>
+      </div>
+      <p class="lead" style="font-size:.92rem;margin-top:20px">Professional work includes private company code that cannot be shared publicly.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="section-kicker">Let's connect</div>
+        <h2 class="section-title" style="margin-bottom:10px">Have a project or opportunity?</h2>
+        <p class="lead">I'm open to full-time remote opportunities and collaboration with international teams.</p>
+        <div class="contact-links">
+          <a class="textlink" href="mailto:wafa52.benyahia21@gmail.com">Email ↗</a>
+          <a class="textlink" href="https://github.com/WafaBen" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="textlink" href="https://www.linkedin.com/in/wafa-benyahia-408137199/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> Wafa Benyahia · Designed and built with care.</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
